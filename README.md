@@ -34,11 +34,13 @@ A curated list of software, services, and resources to create videos.
 
 - [Fountain] - Plain text markup language for screenwriting.
 - [Plotdot] - AI-Powered screenwriting assistant.
+- [Prewrite] - Story planning tool with a built-in screenplay editor.
 - [Scriptation] - Mark up, annotate, and organize scripts.
 - [Scriptio] - Minimalist screenwriting tool.
 
 [Fountain]: https://fountain.io
 [Plotdot]: https://plotdot.ai/en
+[Prewrite]: https://prewrite.com
 [Scriptation]: https://scriptation.com
 [Scriptio]: https://github.com/Lycoon/scriptio
 
