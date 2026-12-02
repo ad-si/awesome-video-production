@@ -72,12 +72,14 @@ A curated list of software, services, and resources to create videos.
 - [FrameCoach] - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
 - [Kivo] - Lightweight desktop teleprompter built with PySide6: frameless, always-on-top overlay with adjustable auto-scrolling.
 - [MacroGraph] - Visual programming tool to automate streaming workflows (Twitch, OBS, MIDI).
+- [YapCam] - Free iPhone camera with a teleprompter under the front lens that follows your voice as you record, in 40 languages.
 
 [Copsy]: https://copsy.app
 [CutWire Prism]: https://github.com/CutWire-Studios/Prism
 [FrameCoach]: https://framecoach.io
 [Kivo]: https://github.com/rajtilakjee/kivo
 [MacroGraph]: https://github.com/Brendonovich/MacroGraph
+[YapCam]: https://yapcam.cc
 
 
 ## Image Editing
