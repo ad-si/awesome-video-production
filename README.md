@@ -231,6 +231,7 @@ Game engines can be used as well:
 - [Flowblade] - Multitrack non-linear video editor for Linux.
 - [GoZen] - Minimalist Video Editor implemented in [Godot].
 - [KDENlive] - Open-source video editor.
+- [Knovum] - Desktop workspace that transcribes audio on-device and burns subtitles and AI voiceovers into the video next to the notes they came from.
 - [MediaEditor] - Lightweight, cross-platform, open-source non-linear editor.
 - [Olive] - Free open-source non-linear video editor.
 - [Palmier] - macOS video editor with AI media generation and agent capabilities built into a multi-track timeline.
@@ -252,6 +253,7 @@ Game engines can be used as well:
 [Flowblade]: https://github.com/jliljebl/flowblade
 [GoZen]: https://github.com/VoylinsGamedevJourney/GoZen
 [KDENlive]: https://kdenlive.org/en/
+[Knovum]: https://github.com/madebyzan/knovum
 [MediaEditor]: https://github.com/opencodewin/MediaEditor
 [Olive]: https://github.com/olive-editor/olive
 [Palmier]: https://www.palmier.io/
