@@ -110,6 +110,7 @@ A curated list of software, services, and resources to create videos.
 - [Manim Video Generator] - Generate Manim animations from natural language descriptions.
 - [mesh2motion] - Rig and animate 3D models in the browser.
 - [Motion Canvas] - Create animated videos using the Canvas API.
+- [Motion Skills] - Agent skills that teach AI coding agents to make motion graphics, kinetic typography, and explainer videos.
 - [MotionGfx] - Procedural motion graphics framework built on Bevy ECS.
 - [Nannou] - Creative coding framework for Rust.
 - [p5.capture] - Record p5.js sketches to various formats.
@@ -146,6 +147,7 @@ A curated list of software, services, and resources to create videos.
 [Manim Video Generator]: https://github.com/rohitg00/manim-video-generator
 [mesh2motion]: https://mesh2motion.org/
 [Motion Canvas]: https://motioncanvas.io
+[Motion Skills]: https://github.com/iart-ai/motion-skills
 [MotionGfx]: https://github.com/voxell-tech/motiongfx
 [Nannou]: https://github.com/nannou-org/nannou/blob/master/examples/draw/draw_capture.rs
 [p5.capture]: https://github.com/tapioca24/p5.capture
