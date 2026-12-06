@@ -325,6 +325,7 @@ Game engines can be used as well:
 - [FLUX 3] - Multimodal foundation model by Black Forest Labs generating
     up to 20 second clips with native audio from text, images, or keyframes.
 - [InVideo] - Create videos with text prompts.
+- [Kling AI] - Generative AI video, image, storyboard, and motion control studio.
 - [Lumen5] - Video creation platform.
 - [Moovly] - AI-powered video creation.
 - [OpenCut] - Open-source video editor for web, desktop, and mobile.
@@ -359,6 +360,7 @@ Game engines can be used as well:
 [FirstCut Studio]: https://firstcutstudio.xyz
 [FLUX 3]: https://bfl.ai/models/flux-3
 [InVideo]: https://invideo.io
+[Kling AI]: https://kling.ai
 [Lumen5]: https://lumen5.com
 [Moovly]: https://www.moovly.com
 [OpenCut]: https://github.com/OpenCut-app/OpenCut
