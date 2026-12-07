@@ -32,11 +32,13 @@ A curated list of software, services, and resources to create videos.
 
 ## Screenwriting
 
+- [DramaSo Script Templates] - Free online 12pt Courier script template builder for stage plays, screenplays, and 9:16 vertical short dramas with `.fountain` and PDF export.
 - [Fountain] - Plain text markup language for screenwriting.
 - [Plotdot] - AI-Powered screenwriting assistant.
 - [Scriptation] - Mark up, annotate, and organize scripts.
 - [Scriptio] - Minimalist screenwriting tool.
 
+[DramaSo Script Templates]: https://drama.so/features/script-templates
 [Fountain]: https://fountain.io
 [Plotdot]: https://plotdot.ai/en
 [Scriptation]: https://scriptation.com
