@@ -326,6 +326,7 @@ Game engines can be used as well:
     up to 20 second clips with native audio from text, images, or keyframes.
 - [InVideo] - Create videos with text prompts.
 - [Lumen5] - Video creation platform.
+- [Magic Hour] - Browser-based AI video, image, and audio creation and editing platform with API and SDKs.
 - [Moovly] - AI-powered video creation.
 - [OpenCut] - Open-source video editor for web, desktop, and mobile.
 - [Pika] - AI-powered video generation.
@@ -360,6 +361,7 @@ Game engines can be used as well:
 [FLUX 3]: https://bfl.ai/models/flux-3
 [InVideo]: https://invideo.io
 [Lumen5]: https://lumen5.com
+[Magic Hour]: https://magichour.ai/
 [Moovly]: https://www.moovly.com
 [OpenCut]: https://github.com/OpenCut-app/OpenCut
 [Pika]: https://pika.art/login
