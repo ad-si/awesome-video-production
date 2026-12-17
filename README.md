@@ -321,7 +321,8 @@ Game engines can be used as well:
 - [Eggnog] - Create AI videos with consistent characters
 - [Eript] - Privacy-First Teleprompter for Creators.
 - [FastlyConvert] - Free online video converter and compressor.
-- [FirstCut Studio] - AI-powered highlight reel creator for action sports and travel footage.
+- [FirstCut Studio] - Conversational video editor for podcasts, events,
+    long-form reviews and travel footage.
 - [FLUX 3] - Multimodal foundation model by Black Forest Labs generating
     up to 20 second clips with native audio from text, images, or keyframes.
 - [InVideo] - Create videos with text prompts.
