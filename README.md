@@ -242,6 +242,7 @@ Game engines can be used as well:
 - [Velorn] - AI-native desktop video editor integrating ComfyUI generation with a timeline.
 - [VidStudio] - Browser video editor with a multi-track timeline, trimming, compression,
     subtitles, and Whisper auto-captions. Files stay on the device.
+- [WipeText] - Browser-based video editor to remove burned-in subtitles, hardcoded captions, and on-screen text, or blur faces and license plates.
 
 [Audapolis]: https://github.com/bugbakery/audapolis
 [Blender for Video Editing]: https://www.blender.org/features/video-editing/
@@ -261,6 +262,7 @@ Game engines can be used as well:
 [Tooscut]: https://tooscut.app
 [Velorn]: https://velorn.ai
 [VidStudio]: https://vidstudio.app
+[WipeText]: https://wipetext.com/
 
 
 ### CLI / Code
