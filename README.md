@@ -271,7 +271,7 @@ Game engines can be used as well:
 - [Editly] - Declarative command line video editing & API.
 - [Etro] - Typescript video-editing framework for the browser.
 - [Graphics livecoding in Common Lisp]
-- [HyperFrames] - Render HTML, CSS and JavaScript animations to MP4, with skills for AI coding agents.
+- [HyperFrames] - Open-source AI video editor: edit your footage or make new videos by chatting with your AI agent, rendered from HTML, CSS and JavaScript animation to MP4.
 - [Jumpcutter] - Automatically edits videos.
 - [LosslessCut] - The swiss army knife of lossless video/audio editing
 - [MoviePy] - Python library for video editing.
