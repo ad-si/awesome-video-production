@@ -228,6 +228,7 @@ Game engines can be used as well:
 - [ClipJS] - Edit videos from your PC or phone.
 - [CutVoke] - Open-source, local-first desktop video editor with a built-in MCP server, so AI agents and people edit the same multi-track timeline.
 - [Donkey Cut] - Free, open-source, local-first browser video editor with multi-track timeline, captions, and an AI assistant.
+- [Elite Editor] - Free local-first video editor with timeline, reviewed AI edits, and FFmpeg export.
 - [Flowblade] - Multitrack non-linear video editor for Linux.
 - [GoZen] - Minimalist Video Editor implemented in [Godot].
 - [KDENlive] - Open-source video editor.
@@ -249,6 +250,7 @@ Game engines can be used as well:
 [ClipJS]: https://clipjs.vercel.app/
 [CutVoke]: https://github.com/frankShan001/CutVoke
 [Donkey Cut]: https://github.com/DonkeyUseCorp/Donkey
+[Elite Editor]: https://github.com/nachoweb3/elite-editor
 [Flowblade]: https://github.com/jliljebl/flowblade
 [GoZen]: https://github.com/VoylinsGamedevJourney/GoZen
 [KDENlive]: https://kdenlive.org/en/
