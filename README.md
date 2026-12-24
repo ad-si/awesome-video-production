@@ -59,11 +59,12 @@ A curated list of software, services, and resources to create videos.
 - [Blooper] - Pre-production assistant and management.
 - [Boords] - Storyboarding tool to plan creative projects.
 - [Gemini Storybook] - Create illustrated storybooks with AI.
+- [Seeli.ai Storyboard] - AI storyboard and pre-production planner: draft shot lists at 0 credits, lock character faces and voices, preview keyframes, and render clips pay-as-you-go.
 
 [Blooper]: https://blooper.ai
 [Boords]: https://boords.com
 [Gemini Storybook]: https://blog.google/products/gemini/storybooks/
-
+[Seeli.ai Storyboard]: https://seeli.ai/storyboard-ai
 
 ## Camera / On-Set Tools
 
