@@ -72,12 +72,14 @@ A curated list of software, services, and resources to create videos.
 - [FrameCoach] - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
 - [Kivo] - Lightweight desktop teleprompter built with PySide6: frameless, always-on-top overlay with adjustable auto-scrolling.
 - [MacroGraph] - Visual programming tool to automate streaming workflows (Twitch, OBS, MIDI).
+- [VixWall Virtual Production LED Calculator] - Free no-login browser calculator for XR and ICVFX LED volumes: panel grids, 3840/7680 Hz refresh, moiré-safe talent distance, 3-phase amps, and PDF export.
 
 [Copsy]: https://copsy.app
 [CutWire Prism]: https://github.com/CutWire-Studios/Prism
 [FrameCoach]: https://framecoach.io
 [Kivo]: https://github.com/rajtilakjee/kivo
 [MacroGraph]: https://github.com/Brendonovich/MacroGraph
+[VixWall Virtual Production LED Calculator]: https://vixwall.com/tools/virtual-production-led-wall-calculator
 
 
 ## Image Editing
