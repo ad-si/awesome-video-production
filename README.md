@@ -279,6 +279,7 @@ Game engines can be used as well:
 - [RemotionUI] - Production-ready motion for Remotion. Source you own.
 - [Revideo] - Open source framework for programmatic video editing.
 - [RobustVideoMatting] - Robust video matting in PyTorch.
+- [subflash] - Burn word-by-word animated captions onto any video from a plain .srt, with ffmpeg only.
 - [VapourSynth] - App, plugin, and library for video manipulation.
 - [Video2X] - Machine-learning video upscaler and frame interpolator (Real-ESRGAN, Anime4K, RIFE).
 - [Videowright] - Create demo videos, explainers, and product walkthroughs
@@ -299,6 +300,7 @@ Game engines can be used as well:
 [RemotionUI]: https://remotionui.com
 [Revideo]: https://github.com/redotvideo/revideo
 [RobustVideoMatting]: https://github.com/PeterL1n/RobustVideoMatting
+[subflash]: https://github.com/krisnaaroraa-cpu/subflash
 [VapourSynth]: https://www.vapoursynth.com/
 [Video2X]: https://github.com/k4yt3x/video2x
 [Videowright]: https://github.com/scosman/videowright
