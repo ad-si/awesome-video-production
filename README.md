@@ -235,6 +235,9 @@ Game engines can be used as well:
 - [Olive] - Free open-source non-linear video editor.
 - [Palmier] - macOS video editor with AI media generation and agent capabilities built into a multi-track timeline.
 - [Recut] - Desktop app to automatically remove silence.
+- [RedactFrame] - Offline browser tool for blurring faces, license plates, chats,
+    and leaked screen text in MP4/MOV videos and stripping hidden GPS tags with
+    zero upload. (commercial, freemium)
 - [Remotion] - Video editing in React.
 - [ShortGPT] - AI framework for automated short/video content creation.
 - [Tooscut] - Source-available browser video editor with WebGPU rendering,
@@ -256,6 +259,7 @@ Game engines can be used as well:
 [Olive]: https://github.com/olive-editor/olive
 [Palmier]: https://www.palmier.io/
 [Recut]: https://getrecut.com/
+[RedactFrame]: https://redactframe.com/
 [Remotion]: https://www.remotion.dev
 [ShortGPT]: https://shortgpt.ai
 [Tooscut]: https://tooscut.app
