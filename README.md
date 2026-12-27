@@ -38,6 +38,7 @@ A curated list of software, services, and resources to create videos.
 - [Scriptio] - Minimalist screenwriting tool.
 
 [Fountain]: https://fountain.io
+[NeoUGC Agent Skills]: https://github.com/neougc/agent-skills
 [Plotdot]: https://plotdot.ai/en
 [Scriptation]: https://scriptation.com
 [Scriptio]: https://github.com/Lycoon/scriptio
@@ -275,6 +276,7 @@ Game engines can be used as well:
 - [Jumpcutter] - Automatically edits videos.
 - [LosslessCut] - The swiss army knife of lossless video/audio editing
 - [MoviePy] - Python library for video editing.
+- [NeoUGC Agent Skills] - MIT-licensed offline Python CLI toolkit (`txt_to_srt.py`, `script_pacing.py`, `safe_zone_check.py`) for EN/CJK SRT/VTT captioning, 3-second hook pacing checks, and 9:16 TikTok/Reels/Shorts safe-zone validation.
 - [Podframes] - Open-source studio and CLI for generating two-host AI podcast videos.
 - [RemotionUI] - Production-ready motion for Remotion. Source you own.
 - [Revideo] - Open source framework for programmatic video editing.
