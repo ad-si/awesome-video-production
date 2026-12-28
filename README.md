@@ -124,6 +124,7 @@ A curated list of software, services, and resources to create videos.
 - [Theater.js] - Animation library for the web.
 - [TiXL] - Open-source software for visual effects and motion graphics for live performances and VJing.
 - [Velyst] - Interactive Typst content creator using Vello and Bevy.
+- [Vizz.fm] - Browser-based music visualizer that exports audio-synced MP4 videos.
 
 [Anime.js]: https://soshace.com/anime-js-to-mp4-and-gif-with-node-js-and-ffmpeg/
 [Animo]: https://animo.video/
@@ -160,6 +161,7 @@ A curated list of software, services, and resources to create videos.
 [Theater.js]: https://www.theatrejs.com
 [TiXL]: https://tixl.app/
 [Velyst]: https://github.com/voxell-tech/velyst
+[Vizz.fm]: https://vizz.fm
 
 Game engines can be used as well:
 
