@@ -56,10 +56,12 @@ A curated list of software, services, and resources to create videos.
 
 ### SaaS
 
+- [AlphaDrama] - Script-to-storyboard and multi-episode 9:16 AI short-drama studio (up to 2K).
 - [Blooper] - Pre-production assistant and management.
 - [Boords] - Storyboarding tool to plan creative projects.
 - [Gemini Storybook] - Create illustrated storybooks with AI.
 
+[AlphaDrama]: https://www.getalphadrama.com/ai-drama-generator
 [Blooper]: https://blooper.ai
 [Boords]: https://boords.com
 [Gemini Storybook]: https://blog.google/products/gemini/storybooks/
